@@ -5,11 +5,8 @@ import re
 # ---------------- CONFIG ----------------
 st.set_page_config(layout="wide", page_title="Heart AI", page_icon="❤️")
 
-import os
-from dotenv import load_dotenv
-
-load_dotenv()
-API_KEY = os.getenv("GROQ_API_KEY")
+# ---------------- API ----------------
+API_KEY = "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"
 
 client = Groq(api_key=API_KEY)
 
